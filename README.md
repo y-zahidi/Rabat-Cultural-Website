@@ -1,51 +1,49 @@
 # Rabat Cultural Website
 
-> A WordPress block-theme site dedicated to Morocco's capital — its medina, neighborhoods, beaches, transport, history. Eight thematic sections, ~80 000 words of original content, accessibility and performance taken seriously.
+> A content-led WordPress block-theme case study for Rabat, combining long-form local information, accessible interface design, performance work, and maintainable editorial patterns.
 
-![status](https://img.shields.io/badge/status-active-5cf2c1?labelColor=0a0e14)
-![license](https://img.shields.io/badge/license-proprietary-5cf2c1?labelColor=0a0e14)
-![wordpress](https://img.shields.io/badge/wordpress-6.4%2B-5cf2c1?labelColor=0a0e14)
+![Portfolio case study](https://img.shields.io/badge/status-portfolio_case_study-5cf2c1?labelColor=0a0e14)
+![Live site](https://img.shields.io/badge/live-site-5cf2c1?labelColor=0a0e14)
+![Platform](https://img.shields.io/badge/platform-WordPress_FSE-5cf2c1?labelColor=0a0e14)
+![Accessibility](https://img.shields.io/badge/accessibility-WCAG_2.1_target-5cf2c1?labelColor=0a0e14)
+
+## Case file
 
 **Live site:** <https://rabatculture.lovestoblog.com>
 
-## What it is
+This project is a digital tourism platform for Rabat. Its design starts with specific, useful content rather than generic destination cards: the medina, neighborhoods, beaches, transport, history, practical information, and local activities are organized into eight editorial sections.
 
-A digital tourism platform for Rabat. The goal was to do the *opposite* of what most tourism sites do — instead of recycled stock photos and generic top-10 lists, write long, specific, useful content (where to actually buy babouches in the medina, how the tramway connects Salé to Agdal, which beach is safe for kids in winter), then design around that content.
+The repository is a **portfolio mirror**. The complete theme source is not published; the public material focuses on architecture, design decisions, selected code samples, screenshots, and measurable presentation choices.
 
-This repo is a **portfolio mirror** — full theme source not included. Code snippets, screenshots and architecture write-up are.
+## What I built and led
 
-## Sections
+| Area | Evidence |
+|:--|:--|
+| **Content system** | Approximately 80,000 words organized into eight thematic sections. |
+| **Theme architecture** | WordPress 6.4+ full-site-editing block theme with approximately 50 custom patterns. |
+| **Interface** | HTML5, CSS3, vanilla JavaScript, responsive layouts, and reusable editorial components. |
+| **Performance** | Lazy loading, WebP fallbacks, deferred JavaScript, and critical-CSS treatment. |
+| **Accessibility** | Semantic structure, keyboard navigation, and a WCAG 2.1 AA target. |
+| **SEO** | Clean URLs, Open Graph metadata, semantic markup, and structured data on key pages. |
 
-1. **Shopping** — souks vs malls, etiquette around bargaining, neighbourhood-by-neighbourhood guide.
-2. **Sports & activities** — golf, water sports, surfing at Témara, gyms.
-3. **Beaches** — the Atlantic coast, family-friendly vs surf spots, safety.
-4. **Nature & parks** — Jardin d'Essais, exotic gardens, walking circuits.
-5. **Historic medina** — UNESCO context, monuments, crafts, living history.
-6. **Getting around** — tramway, bus, taxis, sustainable mobility.
-7. **Neighborhoods** — six districts, character and amenities.
-8. **Practical info** — visa, currency, climate, customs, emergencies.
+## Design system
 
-## Built with
+The visual language uses a warm editorial palette, a display serif for cultural context, and a neutral sans-serif for navigation and utility content. Reusable block patterns keep the visual system consistent while allowing a content editor to work without editing PHP templates.
 
-- WordPress 6.4+ block-theme architecture (FSE).
-- PHP 8.0+, MySQL 8.
-- ~50 custom block patterns.
-- HTML5 + CSS3 + vanilla JavaScript (ES6+).
-- ~1 500 lines of CSS, ~320 lines of JS — deliberately small.
+```css
+:root {
+  --color-primary:   #B8302A;
+  --color-secondary: #2C6E49;
+  --color-accent:    #3A5F7D;
+  --color-gold:      #C9A961;
+  --font-display:    'Playfair Display', serif;
+  --font-body:       'Inter', sans-serif;
+}
+```
 
-## What I optimised for
-
-| Concern | What I did |
-|---|---|
-| Performance | Lazy-loaded images, WebP with fallbacks, critical CSS inlined, JS deferred. Mobile PageSpeed sits at 92, desktop at 98 in tests. |
-| Accessibility | WCAG 2.1 AA target — keyboard navigation, screen-reader-friendly, semantic HTML. |
-| Maintenance | Block patterns over hard-coded templates so the content team can edit without touching PHP. |
-| SEO | Clean URLs, semantic markup, OG tags, structured data on key pages. |
-
-## Code snippets
+## Selected implementation
 
 ```php
-// Register custom block patterns for the theme
 function rabat_register_block_patterns() {
     register_block_pattern_category(
         'rabat-patterns',
@@ -61,35 +59,34 @@ function rabat_register_block_patterns() {
 }
 ```
 
-```css
-:root {
-  /* Moroccan-leaning palette */
-  --color-primary:   #B8302A;  /* zellige red */
-  --color-secondary: #2C6E49;  /* mint green */
-  --color-accent:    #3A5F7D;  /* atlantic blue */
-  --color-gold:      #C9A961;
-  --font-display: 'Playfair Display', serif;
-  --font-body:    'Inter', sans-serif;
-}
-```
+## Visual evidence
 
-## Screenshots
-
-| Homepage | Mobile |
+| Desktop experience | Mobile experience |
 |:--:|:--:|
-| ![home](screenshots/homepage-desktop.png) | ![mobile](screenshots/homepage-mobile.png) |
+| ![Rabat Cultural Website desktop](screenshots/homepage-desktop.png) | ![Rabat Cultural Website mobile](screenshots/homepage-mobile.png) |
+
+Additional examples are available in [`screenshots/`](screenshots/), including the shopping page and interaction states.
+
+## What this proves
+
+This case study demonstrates content architecture, component reuse, responsive interface work, accessibility-aware implementation, performance optimization, and deployment ownership. It also shows how to lead a small team project while documenting individual responsibility honestly.
 
 ## Roadmap
 
-- [x] Eight thematic sections, full content.
-- [x] FSE block theme, ~50 patterns.
+- [x] Eight thematic sections and full editorial content.
+- [x] Full-site-editing block theme and reusable patterns.
 - [ ] Event calendar with category filtering.
-- [ ] Interactive map (Leaflet, OpenStreetMap tiles).
-- [ ] Multilingual (Arabic, French, English).
-- [ ] Newsletter + RSS for cultural events.
+- [ ] Interactive map using Leaflet and OpenStreetMap.
+- [ ] Arabic, French, and English content layers.
+- [ ] Newsletter and RSS feed for cultural events.
 
-## Credit & honesty
+## Contribution boundary
 
-This started as a school assignment with a small team; I led the build (theme, performance, accessibility, deployment) and wrote most of the long-form content myself. If you reach out and want a list of teammates or want to license the theme, that's a real conversation — yassirzahidi8@gmail.com.
+This began as a school assignment with a small team. I led the theme, performance, accessibility, deployment, and most of the long-form content. The full theme source is not included in this portfolio mirror.
 
-— Yassir Zahidi · Rabat, Morocco · [portfolio](https://y-zahidi.github.io)
+## References
+
+- [Live website](https://rabatculture.lovestoblog.com)
+- [Portfolio](https://y-zahidi.github.io)
+- [GitHub profile](https://github.com/y-zahidi)
+- [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
