@@ -1,11 +1,6 @@
-# Rabat Cultural Website
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="Rabat Cultural Website. A guide to Rabat, built on a custom WordPress block theme. WordPress, PHP, CSS."></picture>
 
 > A content-led WordPress block-theme case study for Rabat, combining long-form local information, accessible interface design, performance work, and maintainable editorial patterns.
-
-![Portfolio case study](https://img.shields.io/badge/status-portfolio_case_study-5cf2c1?labelColor=0a0e14)
-![Live site](https://img.shields.io/badge/live-site-5cf2c1?labelColor=0a0e14)
-![Platform](https://img.shields.io/badge/platform-WordPress_FSE-5cf2c1?labelColor=0a0e14)
-![Accessibility](https://img.shields.io/badge/accessibility-WCAG_2.1_target-5cf2c1?labelColor=0a0e14)
 
 ## Case file
 
@@ -90,3 +85,7 @@ This began as a school assignment with a small team. I led the theme, performanc
 - [Portfolio](https://y-zahidi.github.io)
 - [GitHub profile](https://github.com/y-zahidi)
 - [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
+
+---
+
+<sub>**More software and data:** [HTMLCamp](https://github.com/y-zahidi/HTMLCamp) · [eduflow-lms](https://github.com/y-zahidi/eduflow-lms) · [FacturationPro](https://github.com/y-zahidi/FacturationPro-Enterprise) · [Water Stress Morocco](https://github.com/y-zahidi/water-stress-morocco-analytics) · [Linux MOTD Dashboard](https://github.com/y-zahidi/linux-motd-dashboard-showcase) · [everything else](https://github.com/y-zahidi)</sub>
