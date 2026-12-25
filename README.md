@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="Rabat Cultural Website. A guide to Rabat, built on a custom WordPress block theme. WordPress, PHP, CSS."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/map/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/map/banner-dark.svg"><img src="assets/map/banner-light.svg" width="100%" alt="Rabat Cultural Website. A guide to Rabat, built on a custom WordPress block theme. WordPress, PHP, CSS."></picture>
 
 > A content-led WordPress block-theme case study for Rabat, combining long-form local information, accessible interface design, performance work, and maintainable editorial patterns.
 
